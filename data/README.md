@@ -1,0 +1,2 @@
+# Data Directory
+The policy PDF documents (i.e., the relevant medical guidelines in the case of our glioblastoma experiments) should be placed in this directory. Unfortunately, we do not have the neccessary rights to share them directly.

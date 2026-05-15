@@ -1,0 +1,2 @@
+# Outputs Directory
+This directory is used for storing any outputs of the ArgEval code, typically in the form of structured JSON files. In this repo, we only provide the patient vignettes while omitting the remaining data files for legal reasons (see the main `README.md`).

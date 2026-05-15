@@ -1,0 +1,3964 @@
+{
+  "vignettes": [
+    {
+      "vignette": "A 50‑year‑old male presents with a newly diagnosed glioblastoma in the non‑dominant frontal lobe. His MGMT promoter is methylated, and his Karnofsky Performance Status is 10, indicating severe functional impairment.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male, newly diagnosed with thalamic glioblastoma; MGMT promoter methylation is present and his Karnofsky Performance Status is 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male with newly diagnosed glioblastoma localized to the brainstem presents with a Karnofsky Performance Status of 10 and an MGMT promoter methylation status that is methylated.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man with a Karnofsky Performance Status of 30 has been newly diagnosed with glioblastoma located in the non‑dominant frontal lobe, and the tumour exhibits MGMT promoter methylation.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man presents with a newly diagnosed glioblastoma located in the thalamus; the tumor is MGMT promoter methylated and his Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man with newly diagnosed glioblastoma of the brainstem, MGMT promoter methylation, and Karnofsky Performance Status of 30 presents for evaluation.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male newly diagnosed with glioblastoma in the non‑dominant frontal lobe, MGMT promoter methylated, and presenting with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man presents with a newly diagnosed glioblastoma in the thalamus; the tumor is MGMT‑methylated and his Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male with newly diagnosed glioblastoma of the brainstem, MGMT promoter methylated, presents with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with a newly diagnosed glioblastoma of the non‑dominant frontal lobe, an MGMT promoter that is methylated, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male with newly diagnosed glioblastoma located in the thalamus, MGMT promoter methylated, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male has a newly diagnosed glioblastoma involving the brainstem; MGMT promoter is methylated and his Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with a new diagnosis of glioblastoma involving the non‑dominant frontal lobe, MGMT promoter methylation, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male with a newly diagnosed thalamic glioblastoma presents with a Karnofsky Performance Status of 90, and tumor DNA testing shows MGMT promoter methylation.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with newly diagnosed glioblastoma in the brainstem, functional with a Karnofsky Performance Status of 90 and MGMT promoter methylated.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male has been newly diagnosed with glioblastoma located in the non‑dominant frontal lobe; his Karnofsky Performance Status is 10 and MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The 50‑year‑old male was newly diagnosed with glioblastoma located in the thalamus; his MGMT methylation status is unknown, and he has a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male with a Karnofsky Performance Status of 10 has been newly diagnosed with a glioblastoma located in the brainstem; MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male is newly diagnosed with glioblastoma located in the non-dominant frontal lobe. His Karnofsky Performance Status is 30 and the MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man presents with a newly diagnosed glioblastoma located in the thalamus. The patient’s Karnofsky Performance Status is 30, and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with a newly diagnosed glioblastoma located in the brainstem, Karnofsky Performance Status 30, and MGMT methylation status unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe; his Karnofsky Performance Status is 50 and MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man with newly diagnosed glioblastoma involving the thalamus is admitted for treatment. His Karnofsky Performance Status is 50, and MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male has been newly diagnosed with glioblastoma in the brainstem; MGMT promoter methylation status is unknown and his Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male has been newly diagnosed with glioblastoma in the non‑dominant frontal lobe; his Karnofsky Performance Status is 70 and MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with a newly diagnosed thalamic glioblastoma; his Karnofsky Performance Status is 70, and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man has been newly diagnosed with glioblastoma located in the brainstem. His MGMT methylation status is unknown and his Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe.  His Karnofsky Performance Status is 90, and MGMT promoter methylation status is currently unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man is newly diagnosed with glioblastoma of the thalamus; MGMT methylation status is unknown and he has a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The 50‑year‑old male presents with a newly diagnosed glioblastoma located in the brainstem; his MGMT promoter methylation status is unknown, and he has a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male has been newly diagnosed with glioblastoma in the non‑dominant frontal lobe; MGMT promoter is unmethylated and his Karnofsky Performance Status is 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man with newly diagnosed glioblastoma of the thalamus, MGMT‑unmethylated, and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with a newly diagnosed glioblastoma in the brainstem, MGMT unmethylated, and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male with a newly diagnosed glioblastoma in the non‑dominant frontal lobe, unmethylated MGMT and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male has been newly diagnosed with a thalamic glioblastoma; MGMT methylation status is unmethylated and his Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man with newly diagnosed glioblastoma located in the brainstem has an unmethylated MGMT promoter and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male with newly diagnosed glioblastoma in the non‑dominant frontal lobe, unmethylated MGMT promoter, and KPS 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with newly diagnosed glioblastoma located in the thalamus; the tumor is MGMT promoter‑unmethylated and his Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man with newly diagnosed glioblastoma involving the brainstem and an unmethylated MGMT promoter has a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old man with a newly diagnosed glioblastoma in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 70 and an unmethylated MGMT promoter status.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male patient, newly diagnosed with glioblastoma located in the thalamus, has an unmethylated MGMT promoter status and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‐year‐old male with an unmethylated MGMT promoter and a Karnofsky Performance Status of 70 has newly been diagnosed with glioblastoma in the brainstem.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male, newly diagnosed with glioblastoma involving the non‑dominant frontal lobe, presents with a Karnofsky Performance Status of 90 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male with an unmethylated MGMT promoter glioblastoma located in the thalamus presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old male presents with a newly diagnosed glioblastoma located in the brainstem. MGMT promoter is unmethylated and his Karnofsky Performance Status is 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe, MGMT‑methylated, presenting with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with newly diagnosed glioblastoma, thrombally located, has an MGMT promoter methylation status and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma located in the brainstem, MGMT‑methylated, presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman presented with a newly diagnosed glioblastoma in the non‑dominant frontal lobe; MGMT promoter is methylated and her Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed thalamic glioblastoma, MGMT‑methylated, presents with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed brainstem glioblastoma, MGMT‑methylated, presents with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed non‑dominant frontal lobe glioblastoma, MGMT promoter methylated, and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed thalamic glioblastoma, MGMT promoter methylated, presents with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old female with newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 50 and MGMT promoter methylation.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a Karnofsky Performance Status of 70 was newly diagnosed with glioblastoma located in the non‑dominant frontal lobe; the tumor is MGMT‑methylated.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old female presents with a newly diagnosed glioblastoma located in the thalamus; the tumor’s MGMT promoter is methylated and her Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed MGMT‑methylated glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman presents with a newly diagnosed glioblastoma in the non‑dominant frontal lobe; her MGMT promoter is methylated and she maintains a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The 50‑year‑old female was newly diagnosed with glioblastoma located in the thalamus. Her tumor is MGMT methylated and she has a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old female with newly diagnosed glioblastoma in the brainstem and an MGMT promoter that is methylated presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman has been newly diagnosed with glioblastoma located in the non‑dominant frontal lobe. Her MGMT promoter methylation status is unknown, and she has a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with newly diagnosed glioblastoma involving the thalamus, MGMT methylation status unknown, presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old female presents with a newly diagnosed glioblastoma located in the brainstem and a Karnofsky Performance Status of 10; MGMT methylation status remains unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with newly diagnosed glioblastoma in the non‑dominant frontal lobe has a Karnofsky Performance Status of 30, and her MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman was newly diagnosed with glioblastoma involving the thalamus. Her Karnofsky Performance Status is 30, and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with newly diagnosed brainstem glioblastoma, MGMT methylation status unknown, has a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman presents with newly diagnosed glioblastoma located in the non-dominant frontal lobe. Her Karnofsky Performance Status is 50, and MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50-year-old woman with a newly diagnosed thalamic glioblastoma, Karnofsky Performance Status of 50, and MGMT methylation status unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman, KPS 50, has been newly diagnosed with glioblastoma located in the brainstem; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old female with a newly diagnosed glioblastoma, MGMT methylation status unknown, Karnofsky Performance Status of 70, and a tumor located in the non‑dominant frontal lobe.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50-year-old woman with a newly diagnosed glioblastoma located in the thalamus has an unknown MGMT methylation status and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma of the brainstem presents with a Karnofsky Performance Status of 70. MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman presents with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe. Her Karnofsky Performance Status is 90 and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma located in the thalamus and unknown MGMT methylation status presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 90 and an unknown MGMT methylation status.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman presents with a newly diagnosed glioblastoma in the non‑dominant frontal lobe. She has an unmethylated MGMT promoter status and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma of the thalamus and unmethylated MGMT status presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma involving the brainstem is noted to have an unmethylated MGMT promoter and a KPS of 10.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma (GBM) in the non-dominant frontal lobe presents with a KPS of 30 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old female was newly diagnosed with glioblastoma of the thalamus, with unmethylated MGMT status and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman newly diagnosed with a brainstem glioblastoma has an unmethylated MGMT promoter and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe, unmethylated MGMT promoter, and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman presents with a newly diagnosed thalamic glioblastoma. She has an unmethylated MGMT promoter and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with a newly diagnosed glioblastoma in the brainstem, unmethylated MGMT status, and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The 50‑year‑old female patient is newly diagnosed with glioblastoma located in the non‑dominant frontal lobe; her MGMT promoter is unmethylated and her Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman was newly diagnosed with a thalamic glioblastoma, with an unmethylated MGMT promoter and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old female presents with a newly diagnosed glioblastoma located in the brainstem. Her MGMT promoter is unmethylated and her Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old woman with newly diagnosed glioblastoma presents with an unmethylated MGMT promoter, a Karnofsky Performance Status of 90, and a tumor located in the non‑dominant frontal lobe.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50-year-old woman with newly diagnosed thalamic glioblastoma, MGMT unmethylated and Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 50‑year‑old female presents with a newly diagnosed glioblastoma located in the brainstem, MGMT promoter unmethylated, and an excellent functional status with a Karnofsky Performance Score of 90.",
+      "parameters": {
+        "age": 50,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man with newly diagnosed glioblastoma located in the non‑dominant frontal lobe has a methylated MGMT promoter and a KPS of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with newly diagnosed glioblastoma involving the thalamus, MGMT promoter methylation, presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male has been newly diagnosed with glioblastoma located in the brainstem, with MGMT promoter methylation present and a Karnofsky Performance Status score of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe, MGMT‑methylated, and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "65‑year‑old male with newly diagnosed glioblastoma of the thalamus, KPS 30, and MGMT promoter methylation.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man with a newly diagnosed glioblastoma involving the brainstem has an MGMT promoter methylated tumor and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with a newly diagnosed glioblastoma in the non‑dominant frontal lobe has an MGMT‑methylated tumor and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with newly diagnosed glioblastoma in the thalamus has a Karnofsky Performance Status of 50 and a methylated MGMT promoter.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man with a newly diagnosed brainstem glioblastoma multimodal therapy consideration is summarized by a Karnofsky Performance Status of 50 and MGMT promoter methylation.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male has been newly diagnosed with glioblastoma involving the non‑dominant frontal lobe; his MGMT promoter is methylated and he has a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male is newly diagnosed with thalamic glioblastoma. The tumour’s MGMT promoter is methylated and his Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male was newly diagnosed with glioblastoma of the brainstem. The tumor is MGMT-methylated and the patient has a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 90 and MGMT promoter methylation.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male presents with a newly diagnosed glioblastoma located in the thalamus; his MGMT promoter is methylated and he has an excellent functional status with a Karnofsky Performance Score of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with a newly diagnosed glioblastoma involving the brainstem presents with a Karnofsky Performance Status of 90. Polymerase chain reaction of the tumour specimen demonstrates MGMT promoter methylation.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with newly diagnosed glioblastoma in the non‑dominant frontal lobe presents with a KPS of 10 and an unknown MGMT methylation status.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with a newly diagnosed glioblastoma located in the thalamus presents with a Karnofsky Performance Status of 10. MGMT methylation status remains unspecified.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male presents with a newly diagnosed glioblastoma located in the brainstem; the MGMT methylation status is unknown, and his Karnofsky Performance Status score is 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65-year-old man has been newly diagnosed with glioblastoma located in the non-dominant frontal lobe. His Karnofsky Performance Status is 30 and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man has been newly diagnosed with a thalamic glioblastoma; his performance status is low (KPS 30) and his MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male has been newly diagnosed with glioblastoma located in the brainstem; MGMT methylation status is unknown, and his Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male presents with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe; his Karnofsky Performance Status is 50 and MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man presents with a thalamic mass that is newly diagnosed as glioblastoma; his Karnofsky Performance Status is 50 and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 50; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with newly diagnosed glioblastoma is presented. The tumor is located in the non-dominant frontal lobe. His Karnofsky performance status is 70 and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male has been newly diagnosed with glioblastoma involving the thalamus. His Karnofsky Performance Status is 70, and the MGMT promoter methylation status is currently unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with newly diagnosed brainstem glioblastoma, MGMT methylation status unknown, has a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 90; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male presents as newly diagnosed with glioblastoma, located in the thalamus. His Karnofsky Performance Status is 90, and MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male presents with a newly diagnosed glioblastoma located in the brainstem. His Karnofsky Performance Status is 90; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man with a Karnofsky Performance Status of 10 presents with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with newly diagnosed glioblastoma in the thalamus presents with a Karnofsky Performance Status of 10 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male newly diagnosed with a brainstem glioblastoma and an unmethylated MGMT promoter presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 30 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with newly diagnosed thalamic glioblastoma, MGMT unmethylated, is present with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male has been newly diagnosed with glioblastoma located in the brainstem; MGMT promoter is unmethylated and his Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man with a newly diagnosed glioblastoma in the non‑dominant frontal lobe, with an unmethylated MGMT promoter and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with an unmethylated MGMT promoter and a Karnofsky Performance Status of 50 is newly diagnosed with a thalamic glioblastoma.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with an unmethylated MGMT promoter presents with a newly diagnosed tumour localized to the brainstem, KPS of 50, and a diagnosis of glioblastoma.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe has an unmethylated MGMT promoter and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male presents with a newly diagnosed glioblastoma located in the thalamus, MGMT unmethylated, and a Karnofsky performance status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male has been newly diagnosed with glioblastoma, located in the brainstem. The patient’s MGMT promoter is unmethylated and he has a current Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with a newly diagnosed glioblastoma in the non‑dominant frontal lobe, unmethylated MGMT promoter, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old male with a newly diagnosed glioblastoma in the thalamus, unmethylated MGMT promoter status, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old man has been newly diagnosed with glioblastoma located in the brainstem; his MGMT promoter is unmethylated and he currently scores a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman presents with a newly diagnosed glioblastoma. Imaging localizes the lesion to the non‑dominant frontal lobe, and MGMT promoter methylation is detected. Her Karnofsky Performance Status is 10, indicating complete dependence in daily activities.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed thalamic glioblastoma that is MGMT‑methylated presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old female with a newly diagnosed glioblastoma of the brainstem, MGMT methylation status methylated, and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "65‑year‑old woman with a newly diagnosed glioblastoma involving the non‑dominant frontal lobe, MGMT promoter methylation positive, presenting with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed thalamic glioblastoma, MGMT promoter methylated, presents with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman has been newly diagnosed with glioblastoma of the brainstem. Her MGMT promoter is methylated, and she has a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with newly diagnosed glioblastoma presents with a tumor in the non‑dominant frontal lobe; her MGMT promoter is methylated and her Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma located in the thalamus, MGMT promoter methylated, and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman has been newly diagnosed with glioblastoma of the brainstem; her MGMT promoter is methylated and her Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman, newly diagnosed with MGMT‑methylated glioblastoma located in the non‑dominant frontal lobe, had a KPS of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed thalamic glioblastoma, MGMT methylated, and a Karnofsky Performance Status of 70 presents for evaluation.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old female with a newly diagnosed glioblastoma located in the brainstem, MGMT promoter methylated, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe and an MGMT‑methylated tumor presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma located in the thalamus, MGMT promoter methylated, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed brainstem glioblastoma, MGMT promoter methylation positive, presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 10. MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old female presents with a newly diagnosed thalamic glioblastoma, has an unknown MGMT methylation status, and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma of the brainstem and an unknown MGMT methylation status presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old female has been newly diagnosed with glioblastoma arising in the non‑dominant frontal lobe; her performance status is KPS 30 and MGMT promoter methylation status is currently unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with newly diagnosed glioblastoma located in the thalamus presented with a Karnofsky Performance Status of 30; MGMT promoter methylation status remains unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old female has been newly diagnosed with glioblastoma (GBM) located in the brainstem; MGMT promoter methylation status is unknown and her Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma in the non-dominant frontal lobe presents with a Karnofsky Performance Status of 50; MGMT promoter methylation status remains unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed thalamic glioblastoma and unknown MGMT methylation status presents with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old female with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 50; her MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman has been newly diagnosed with glioblastoma located in the non‑dominant frontal lobe. Her Karnofsky Performance Status is 70, and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old female with a newly diagnosed glioblastoma located in the thalamus presents with a Karnofsky Performance Status of 70. MGMT promoter methylation status is unavailable.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a Karnofsky Performance Status of 70 presents with a newly diagnosed glioblastoma located in the brainstem; her MGMT promoter methylation status is currently unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old female, with an MGMT methylation status unknown, presents with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe; her Karnofsky Performance Status is 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman has been newly diagnosed with glioblastoma involving the thalamus. Her Karnofsky Performance Status is 90, and her MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The patient is a 65‑year‑old woman who has been newly diagnosed with glioblastoma located in the brainstem; her MGMT methylation status is unknown, and she has a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with newly diagnosed glioblastoma in the non‑dominant frontal lobe, MGMT unmethylated, presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman, whose most recent workup shows an unmethylated MGMT promoter, has been newly diagnosed with a glioblastoma located in the thalamus; her Karnofsky Performance Status is 10.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with KPS 10 has a newly diagnosed glioblastoma located in the brainstem, and her MGMT promoter is unmethylated.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky performance status of 30 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman presents with a newly diagnosed glioblastoma of the thalamus; her tumor is MGMT‑unmethylated and she has a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with an unmethylated MGMT promoter presents with a newly diagnosed glioblastoma localized to the brainstem and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe has an unmethylated MGMT promoter and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman was newly diagnosed with glioblastoma located in the thalamus. She is MGMT‑unmethylated and presents with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman was newly diagnosed with an MGMT‑unmethylated glioblastoma located in the brainstem, with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman, newly diagnosed with glioblastoma located in the non‑dominant frontal lobe, has an unmethylated MGMT promoter and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman presents with a newly diagnosed thalamic glioblastoma, MGMT promoter unmethylated, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman has been newly diagnosed with glioblastoma of the brainstem; she is KPS 70 and her MGMT promoter is unmethylated.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe, MGMT promoter unmethylated, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with an unmethylated MGMT promoter presents with a newly diagnosed glioblastoma located in the thalamus and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 65‑year‑old woman with newly diagnosed glioblastoma, MGMT unmethylated, Karnofsky Performance Status of 90, and a tumor located in the brainstem.",
+      "parameters": {
+        "age": 65,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man, newly diagnosed with glioblastoma located in the non-dominant frontal lobe, has a methylated MGMT promoter and an extremely low Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man with a newly diagnosed methylated MGMT glioblastoma located in the thalamus presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male presents with a newly diagnosed glioblastoma confined to the brainstem, MGMT promoter is methylated, and his Karnofsky Performance Status has fallen to 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male newly diagnosed with glioblastoma located in the non‑dominant frontal lobe has an MGMT promoter that is methylated and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man with a newly diagnosed thalamic glioblastoma and MGMT methylation positivity presents with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male is newly diagnosed with glioblastoma located in the brainstem, with MGMT promoter methylation and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a newly diagnosed glioblastoma in the non‑dominant frontal lobe, MGMT promoter methylated, presents with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a newly diagnosed thalamic glioblastoma, MGMT promoter methylated, has a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man presents with a newly diagnosed glioblastoma located in the brainstem. He has a KPS of 50, and the tumour displays methylated MGMT.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man presents with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe; molecular testing shows an MGMT‑methylated promoter and he has a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male, newly diagnosed with thalamic glioblastoma, presents with a Karnofsky Performance Status of 70 and MGMT promoter methylation.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a newly diagnosed glioblastoma, MGMT methylated, located in the brainstem, maintains a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75-year-old man presents with a newly diagnosed glioblastoma located in the non-dominant frontal lobe. He has a Karnofsky Performance Status of 90 and the tumor is MGMT‑methylated.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a newly diagnosed thalamic glioblastoma, MGMT‑methylated, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a newly diagnosed glioblastoma located in the brainstem. He has a Karnofsky Performance Status of 90 and MGMT promoter methylation.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male has a newly diagnosed glioblastoma located in the non‑dominant frontal lobe, with unknown MGMT methylation status and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man with newly diagnosed glioblastoma in the thalamus presents with a Karnofsky Performance Status of 10; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male has been newly diagnosed with glioblastoma, with known MGMT methylation status unknown, a Karnofsky Performance Status of 10, and a tumour located in the brainstem.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75-year-old male with a newly diagnosed glioblastoma located in the non-dominant frontal lobe, an unknown MGMT methylation status, and a Karnofsky Performance Status of 30 presents to the oncology clinic.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man with a newly diagnosed thalamic glioblastoma presents with a KPS of 30; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 30; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 50, and his MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75-year-old male patient with a newly diagnosed glioblastoma located in the thalamus, an unknown MGMT methylation status, and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "Mr. X, a 75-year-old man, has been newly diagnosed with glioblastoma involving the brainstem; MGMT promoter methylation status is unknown and his Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a new diagnosis of glioblastoma multiforme located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 70; O6‑methylguanine‑DNA methyltransferase promoter methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a newly diagnosed glioblastoma in the thalamus presents with a Karnofsky Performance Status of 70; MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male has a new diagnosis of glioblastoma located in the brainstem, with an unknown MGMT methylation status and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a Karnofsky Performance Status of 90 presents with a newly diagnosed glioblastoma localized to the non‑dominant frontal lobe; MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male presents with a newly diagnosed glioblastoma located in the thalamus; his MGMT methylation status is unknown and his Karnofsky Performance Status is 90.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75-year-old male with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 90; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man with a newly diagnosed glioblastoma in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 10 and has unmethylated MGMT promoter status.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male, newly diagnosed with glioblastoma, has an unmethylated MGMT promoter, a Karnofsky Performance Status of 10, and a tumor located in the thalamus.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man presents with a newly diagnosed glioblastoma located in the brainstem, has an unmethylated MGMT promoter, and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male presents with a newly diagnosed glioblastoma of the non‑dominant frontal lobe; the tumor is MGMT‑unmethylated and the patient’s Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male presents with a newly diagnosed thalamic glioblastoma; MGMT methylation status is unmethylated and his Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male has been newly diagnosed with glioblastoma located in the brainstem. He has an unmethylated MGMT promoter status and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male presents with a newly diagnosed glioblastoma in the non‑dominant frontal lobe, has an unmethylated MGMT promoter, and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male presented with newly diagnosed glioblastoma involving the thalamus. The tumor’s MGMT promoter is unmethylated and his Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with a newly diagnosed brainstem glioblastoma, MGMT unmethylated, presents with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with an unmethylated MGMT promoter and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male was newly diagnosed with glioblastoma involving the thalamus. MGMT promoter status was unmethylated and his Karnofsky Performance Status was 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male patient presents with a newly diagnosed brainstem glioblastoma, MGMT unmethylated, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with newly diagnosed glioblastoma in the non‑dominant frontal lobe, MGMT promoter unmethylated, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old man with a newly diagnosed thalamic glioblastoma, MGMT gene unmethylated, presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old male with newly diagnosed, MGMT‑unmethylated glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 75,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman, newly diagnosed with glioblastoma, has a tumour located in the non‑dominant frontal lobe. Her MGMT promoter is methylated and her Karnofsky Performance Status is 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma of the thalamus, methylated MGMT promoter, and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old female was newly diagnosed with glioblastoma located in the brainstem; her MGMT promoter is methylated and her Karnofsky Performance Status is 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 30; the tumor is MGMT methylated.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a KPS of 30 has been newly diagnosed with a thalamic glioblastoma whose MGMT promoter is methylated.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed MGMT‑methylated glioblastoma localized to the brainstem presents with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman was newly diagnosed with glioblastoma in the non-dominant frontal lobe. She has a methylated MGMT promoter and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman, newly diagnosed with thalamic glioblastoma, has MGMT promoter methylation and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old female presents with a newly diagnosed brainstem glioblastoma. The tumor shows MGMT promoter methylation and the patient has a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe has an MGMT promoter methylation status and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman, newly diagnosed with a thalamic glioblastoma, has an MGMT promoter methylated tumor and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma in the brainstem, MGMT promoter methylated, presents with a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman recently diagnosed with glioblastoma affecting the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 90 and MGMT promoter methylation.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed thalamic glioblastoma has an MGMT‑methylated tumor and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 90 and MGMT promoter methylation.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a Karnofsky Performance Status of 10 has a newly diagnosed glioblastoma in the non‑dominant frontal lobe; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old female with a newly diagnosed thalamic glioblastoma presents with a Karnofsky Performance Status of 10; her MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The 75‑year‑old female presents with a newly diagnosed glioblastoma of the brainstem; MGMT methylation status is unknown and her Karnofsky Performance Status is 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe has a Karnofsky Performance Score of 30, and her MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "Seventy‑five‑year‑old woman with a newly diagnosed glioblastoma located in the thalamus, an MGMT promoter methylation status that is unknown, and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75-year-old woman with a newly diagnosed glioblastoma localized to the brainstem presents with a Karnofsky Performance Status of 30; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman has been newly diagnosed with glioblastoma involving the non‑dominant frontal lobe. She has a Karnofsky Performance Status of 50 and her MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a Karnofsky Performance Status of 50 has been newly diagnosed with a thalamic glioblastoma; MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 50; MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old female presents with a newly diagnosed glioblastoma in the non‑dominant frontal lobe. Her MGMT methylation status is unknown, and her Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman has been newly diagnosed with glioblastoma involving the thalamus; MGMT methylation status is unknown, and her Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed brainstem glioblastoma presents with a Karnofsky Performance Status of 70; her MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 90. MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman, KPS 90, has been newly diagnosed with glioblastoma in the thalamus; her MGMT methylation status remains unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 90. MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with newly diagnosed glioblastoma in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 10 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with newly diagnosed glioblastoma in the thalamus, MGMT unmethylated, presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old female with a newly diagnosed glioblastoma affecting the brainstem, MGMT promoter unmethylated and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "Seventy‑five‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 30 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The 75‑year‑old female presents with a newly diagnosed thalamic glioblastoma that is MGMT‑unmethylated and has a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma located in the brainstem, MGMT promoter unmethylated, and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 50; her MGMT promoter is unmethylated.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The patient is a 75‑year‑old woman newly diagnosed with glioblastoma of the thalamus, MGMT promoter unmethylated, with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with an unmethylated MGMT promoter presents with a newly diagnosed glioblastoma located in the brainstem and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old female patient with newly diagnosed glioblastoma located in the non‑dominant frontal lobe, MGMT promoter unmethylated, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman presents for evaluation and is newly diagnosed with a thalamic glioblastoma. Her MGMT promoter is unmethylated, and her Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old female, newly diagnosed with a glioblastoma located in the brainstem, has an unmethylated MGMT promoter and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed glioblastoma in the non-dominant frontal lobe, MGMT promoter unmethylated, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 75‑year‑old woman with a newly diagnosed thalamic glioblastoma, MGMT unmethylated, presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The 75‑year‑old female patient presents with a newly diagnosed glioblastoma located in the brainstem; her Karnofsky Performance Status is 90 and the tumor is MGMT‑unmethylated.",
+      "parameters": {
+        "age": 75,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male was recently diagnosed with glioblastoma confined to the non‑dominant frontal lobe, is MGMT‑methylated, and has a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man with newly diagnosed thalamic glioblastoma, MGMT promoter methylation positive, presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man presents with a newly diagnosed glioblastoma located in the brainstem; he has MGMT promoter methylation and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has been newly diagnosed with glioblastoma located in the non‑dominant frontal lobe. He has MGMT promoter methylation and a Karnofsky Performance Status score of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The 85‑year‑old male was newly diagnosed with a thalamic glioblastoma; MGMT promoter is methylated and his Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has been newly diagnosed with glioblastoma in the brainstem. The tumor demonstrates MGMT promoter methylation, and the patient currently has a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe, MGMT promoter methylated, presents with a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man has been newly diagnosed with a thalamic glioblastoma; his tumor’s MGMT promoter is methylated and his Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with newly diagnosed glioblastoma located in the brainstem has a methylated MGMT promoter and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male, newly diagnosed with glioblastoma located in the non‑dominant frontal lobe, has a methylated MGMT promoter and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man presents with a newly diagnosed glioblastoma located in the thalamus, MGMT promoter methylated, and a Karnofsky Performance Status score of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with a newly diagnosed brainstem glioblastoma, MGMT promoter methylated, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man presents with a newly diagnosed glioblastoma located in the non-dominant frontal lobe. He has a Karnofsky Performance Status of 90 and an MGMT promoter that is methylated.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "The patient, an 85‑year‑old male, has newly diagnosed glioblastoma involving the thalamus, with an MGMT promoter that is methylated and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with a Karnofsky Performance Status of 90 has been newly diagnosed with a methylated MGMT‑status glioblastoma located in the brainstem.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man with a newly diagnosed glioblastoma in the non‑dominant frontal lobe has a Karnofsky Performance Status of 10 and an unknown MGMT methylation status.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has been newly diagnosed with glioblastoma in the thalamus; MGMT methylation status is unknown and he has a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with a newly diagnosed glioblastoma located in the brainstem presents with a Karnofsky Performance Status of 10; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man with a newly diagnosed glioblastoma in the non‑dominant frontal lobe and unknown MGMT methylation status presents with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man was newly diagnosed with a thalamic glioblastoma; his Karnofsky Performance Status is 30 and MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A newly diagnosed 85‑year‑old male presents with glioblastoma located in the brainstem, a KPS of 30, and an unknown MGMT methylation status.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male was newly diagnosed with glioblastoma located in the non‑dominant frontal lobe. His MGMT promoter methylation status is currently unknown, and he has a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has a newly diagnosed glioblastoma located in the thalamus. His Karnofsky Performance Status is 50, and MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with a newly diagnosed brainstem glioblastoma presents with a Karnofsky Performance Status of 50. MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has a newly diagnosed glioblastoma located in the non‑dominant frontal lobe. His Karnofsky Performance Status is 70, and MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has been newly diagnosed with glioblastoma located in the thalamus. His Karnofsky Performance Status is 70, and MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male presents with a newly diagnosed glioblastoma located in the brainstem, Karnofsky performance status of 70, and MGMT methylation status unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has been newly diagnosed with glioblastoma in the non‑dominant frontal lobe; his Karnofsky Performance Status is 90 and his MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with newly diagnosed glioblastoma of the thalamus presents with a Karnofsky Performance Status of 90. MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with newly diagnosed glioblastoma in the brainstem, KPS 90; MGMT methylation status unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with a Karnofsky Performance Status of 10 is newly diagnosed with MGMT‑unmethylated glioblastoma located in the non‑dominant frontal lobe.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with a newly diagnosed thalamic glioblastoma, MGMT unmethylated, and a Karnofsky Performance Score of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has been newly diagnosed with glioblastoma located in the brainstem; MGMT promoter is unmethylated and his Karnofsky Performance Status is 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male has been newly diagnosed with glioblastoma located in the non‑dominant frontal lobe; the tumor is unmethylated for MGMT, and he has a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man with a Karnofsky Performance Status of 30 is newly diagnosed with an unmethylated glioblastoma involving the thalamus.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with a newly diagnosed glioblastoma located in the brainstem has an unmethylated MGMT promoter and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man presents with a newly diagnosed glioblastoma arising in the non‑dominant frontal lobe; he has an unmethylated MGMT promoter and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man with a Karnofsky Performance Status of 50 and unmethylated MGMT status has been newly diagnosed with glioblastoma located in the thalamus.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male, newly diagnosed with glioblastoma (GBM) involving the brainstem, presents with a Karnofsky Performance Status of 50 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 70 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old man presents with a newly diagnosed thalamic glioblastoma; MGMT promoter is unmethylated and his Karnofsky Performance Status is 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male patient presents with a newly diagnosed glioblastoma, confirmed to have an unmethylated MGMT promoter and tumor located in the brainstem, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with newly diagnosed glioblastoma in the non‑dominant frontal lobe, MGMT unmethylated, and a KPS of 90.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old male with a newly diagnosed glioblastoma involving the thalamus, presenting with a Karnofsky Performance Status of 90 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "Eighty‑five‑year‑old male with a newly diagnosed glioblastoma, located in the brainstem, MGMT promoter unmethylated, and a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 85,
+        "sex": "male",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman, newly diagnosed with glioblastoma involving the non‑dominant frontal lobe, has MGMT promoter methylation and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female with a newly diagnosed thalamic glioblastoma, MGMT promoter methylated, and a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a newly diagnosed brainstem glioblastoma, MGMT promoter methylated, presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female with a newly diagnosed glioblastoma in the non-dominant frontal lobe has methylated MGMT and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female with a newly diagnosed thalamic glioblastoma, MGMT promoter methylated, presenting with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "Elderly 85‑year‑old woman with newly diagnosed glioblastoma of the brainstem, MGMT‑methylated, presenting with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman, with a KPS of 50, has been newly diagnosed with glioblastoma confined to the non‑dominant frontal lobe; her MGMT promoter is methylated.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman presents with a newly diagnosed thalamic glioblastoma. Molecular testing shows MGMT promoter methylation, and her Karnofsky Performance Status is 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female was diagnosed with glioblastoma located in the brainstem. The tumour shows a methylated MGMT promoter and the patient has a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman presents with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe, MGMT promoter methylation status positive, and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with newly diagnosed glioblastoma involving the thalamus, whose tumor is MGMT‑methylated, has a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a Karnofsky Performance Status of 70 presents with a newly diagnosed brainstem glioblastoma; MGMT promoter methylation is noted.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 90 and a methylated MGMT promoter.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman, with a Karnofsky Performance Status of 90, has been newly diagnosed with a thalamic glioblastoma that is MGMT‑methylated.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female patient has been newly diagnosed with glioblastoma located in the brainstem. Her MGMT promoter is methylated and her Karnofsky Performance Status is 90.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "methylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman was newly diagnosed with glioblastoma involving the non‑dominant frontal lobe. Her Karnofsky Performance Status is 10 and her MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female with a newly diagnosed glioblastoma located in the thalamus and an unknown MGMT methylation status presents with a Karnofsky Performance Status of 10.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with newly diagnosed glioblastoma of the brainstem presents with a Karnofsky Performance Status of 10, and her MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with newly diagnosed glioblastoma involving the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 30. MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female patient with a newly diagnosed glioblastoma in the thalamus, KPS of 30, and MGMT methylation status unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female patient presented with a newly diagnosed glioblastoma involving the brainstem. Her Karnofsky Performance Status is 30, and MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 50; her MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female with a Karnofsky Performance Status of 50 has a newly diagnosed glioblastoma located in the thalamus; MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female patient, newly diagnosed with a brainstem glioblastoma, has a Karnofsky Performance Status of 50 and an unknown MGMT methylation status.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female patient presents with newly diagnosed glioblastoma located in the non‑dominant frontal lobe and has a Karnofsky Performance Status of 70; MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a new diagnosis of glioblastoma located in the thalamus presents with a Karnofsky Performance Status of 70; MGMT promoter methylation status is currently unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman, with a Karnofsky Performance Status of 70, has a newly diagnosed glioblastoma localized to the brainstem; her MGMT methylation status is currently unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a Karnofsky Performance Status of 90 is newly diagnosed with a glioblastoma situated in the non‑dominant frontal lobe; MGMT promoter methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a Karnofsky Performance Status of 90 was recently diagnosed with a thalamic glioblastoma; MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female has been newly diagnosed with glioblastoma located in the brainstem. She has a Karnofsky Performance Status of 90. MGMT methylation status is unknown.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unknown",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe, unmethylated MGMT promoter status, and a Karnofsky Performance Status of 10 presents for evaluation.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with newly diagnosed glioblastoma in the thalamus presents with a Karnofsky Performance Status of 10 and an unmethylated MGMT promoter.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female, with an unmethylated MGMT promoter and a Karnofsky Performance Status of 10, has been newly diagnosed with glioblastoma located in the brainstem.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 10,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with a newly diagnosed glioblastoma in the non‑dominant frontal lobe, MGMT unmethylated, and a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman presents with a newly diagnosed thalamic glioblastoma; her MGMT promoter is unmethylated and her Karnofsky Performance Status is 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female with a newly diagnosed glioblastoma of the brainstem and an unmethylated MGMT promoter presents with a Karnofsky Performance Status of 30.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 30,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female has been newly diagnosed with glioblastoma localized to the non‑dominant frontal lobe. Her MGMT promoter is unmethylated and she has a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female with a newly diagnosed thalamic glioblastoma, MGMT promoter unmethylated, and a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A 85‑year‑old female presents with a newly diagnosed glioblastoma located in the brainstem. She is MGMT promoter unmethylated and has a Karnofsky Performance Status of 50.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 50,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "A newly diagnosed glioblastoma (GBM) in an 85‑year‑old female, located in the non-dominant frontal lobe, has an unmethylated MGMT promoter and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman, newly diagnosed with a thalamic glioblastoma, has an unmethylated MGMT promoter and a Karnofsky Performance Status of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female with a newly diagnosed brainstem glioblastoma, MGMT unmethylated, and a KPS of 70.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 70,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with newly diagnosed glioblastoma located in the non‑dominant frontal lobe presents with a Karnofsky Performance Status of 90. The tumor is MGMT unmethylated.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "non-dominant frontal lobe"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old woman with newly diagnosed MGMT‑unmethylated glioblastoma localized to the thalamus presents with a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "thalamus"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    },
+    {
+      "vignette": "An 85‑year‑old female presents with a newly diagnosed glioblastoma located in the brainstem. The tumor is MGMT‑unmethylated, and the patient demonstrates a Karnofsky Performance Status of 90.",
+      "parameters": {
+        "age": 85,
+        "sex": "female",
+        "mgmt": "unmethylated",
+        "kps": 90,
+        "location": "brainstem"
+      },
+      "condition": "The patient has been newly diagnosed with glioblastoma (GBM)."
+    }
+  ]
+}
